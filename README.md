@@ -1,6 +1,6 @@
 # AWS Certified AI Practitioner (AIF-C01) study guide and practice drills
 
-Free revision material for the AIF-C01 exam. It is plain HTML with no build step and no accounts, so anyone can use it.
+Free revision material for the AIF-C01 exam. Live site: https://parth415.github.io/aws-ai-practitioner-aif-c01/ (practice drills: https://parth415.github.io/aws-ai-practitioner-aif-c01/drills.html). It is plain HTML with no build step and no accounts, so anyone can use it.
 
 | Page | What it is |
 |---|---|
